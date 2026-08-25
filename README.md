@@ -38,10 +38,7 @@ Analyze historical sales data to track revenue growth, uncover seasonal sales fl
 
 ---
 
-## 🚀 How to Run the Project
 
-1. **Clone the repository:**
-   ```bash
 ## 🚀 How to Run the Project
 
 1. **Clone the repository:**
